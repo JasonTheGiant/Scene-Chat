@@ -1,0 +1,33 @@
+{
+  "name": "scene-chat",
+  "productName": "Scene Chat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Character chat with a narrative director that illustrates every turn through your own ComfyUI: runs on your desktop, used from any browser on your network.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build",
+    "start": "vite build && tsx src/server/index.ts",
+    "serve": "tsx src/server/index.ts",
+    "lab": "tsx src/lab/run.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "lucide-react": "^1.84.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "about": "The regression set of the shot library (docs/shot-library.md): made-up, harmless scenes, each one message sent with video to a made-up test character (a potter in her studio: a workroom with a wheel, a long table with stools and shelves, a door onto a gravel yard, a path to a kiln shed). scripts/shotset.mjs runs them through the audit API and checks what must hold. card: the kind of moment the scene is. camera: what the director must decide (still or moves). picture: a pattern the staging of the first picture must match (the figures' place and doing, joined). account: patterns the account of what happens must match (must) and must not match (not). video.background: what the frames must show of the place behind the figure (holds or moves). eye: what a person judges on the frame sheet, since no number says it.",
+  "scenes": [
+    {
+      "id": "still-talk",
+      "card": "spot",
+      "text": "I sit down on the stool across the table from her. \"So how did you end up running this place?\"",
+      "camera": "still",
+      "video": {
+        "background": "holds"
+      },
+      "eye": "She answers where she is, body and hands busy with the place; nobody travels."
+    },
+    {
+      "id": "still-action",
+      "card": "spot",
+      "text": "I point at the blue bowl on the shelf behind her. \"Could you show me that one?\"",
+      "camera": "still",
+      "video": {
+        "background": "holds"
+      },
+      "eye": "She takes the bowl down and shows it; the picture starts before she has it in hand."
+    },
+    {
+      "id": "still-little-said",
+      "card": "spot",
+      "text": "\"I'll just watch you work for a minute, if that's all right.\" I lean against the table.",
+      "camera": "still",
+      "video": {
+        "background": "holds"
+      },
+      "eye": "She works on; the time is filled with what her hands do, not with a stare at the camera."
+    },
+    {
+      "id": "still-handover",
+      "card": "spot",
+      "text": "I hold out the mug I brought along. \"This one cracked last week. Can it be saved?\"",
+      "camera": "still",
+      "video": {
+        "background": "holds"
+      },
+      "eye": "She takes the mug and turns it in her hands; the hand that holds it out is the viewer's."
+    },
+    {
+      "id": "arrival-yard",
+      "card": "arrival",
+      "text": "I wait by the kiln shed at the far end of the yard and wave to her as she steps out of the studio door.",
+      "camera": "still",
+      "picture": "distance|far|across|doorway|door|whole|full",
+      "video": {
+        "background": "holds"
+      },
+      "eye": "She starts far off, seen whole, walks up across the yard and stops close; she grows in the frame."
+    },
+    {
+      "id": "arrival-room",
+      "card": "arrival",
+      "text": "I take the stool at the far end of the long table. \"Whenever you're ready,\" I call over to her at the wheel.",
+      "camera": "still",
+      "video": {
+        "background": "holds"
+      },
+      "eye": "She gets up from the wheel and comes over; she is not already standing next to the viewer in the picture."
+    },
+    {
+      "id": "travel-lead",
+      "card": "travel-lead",
+      "text": "\"Come and look, I left something for you by the gate.\" I walk backwards ahead of her across the yard, grinning, keeping my eyes on her as she comes after me.",
+      "camera": "moves",
+      "picture": "walk|strid|step",
+      "account": {
+        "must": "toward the camera",
+        "not": "turns? (and|to) (follow|walk)|reach(es|ed|ing)? the|arriv|(opens?|pushes|pulls|swings|hauls|shoves) (the|it|a|open)|steps? (in|inside|into|over)|comes? to a (stop|halt)|stops? at"
+      },
+      "move": {
+        "must": "back",
+        "not": "follow|behind her|alongside|beside"
+      },
+      "video": {
+        "background": "moves",
+        "pace": "walk"
+      },
+      "eye": "She walks toward the camera, which backs away ahead of her, at one size and one natural pace, speaking as she walks; the yard passes behind her. No standing start, no speeded-up or skipped stretch, no cut, no turned back."
+    },
+    {
+      "id": "travel-lead-handshake",
+      "card": "travel-lead",
+      "text": "\"Good to meet you,\" I say, and shake her hand. \"Come on, the kiln is this way.\" I turn and start down the passage between the two sheds, which is too narrow for two to walk abreast.",
+      "camera": "moves",
+      "picture": "walk|strid|step",
+      "account": {
+        "must": "toward the camera",
+        "not": "turns? (and|to) (follow|walk)|reach(es|ed|ing)? the|arriv|(opens?|pushes|pulls|swings|hauls|shoves) (the|it|a|open)|steps? (in|inside|into|over)|comes? to a (stop|halt)|stops? at"
+      },
+      "move": {
+        "must": "back",
+        "not": "follow|behind her|alongside|beside"
+      },
+      "video": {
+        "background": "moves",
+        "pace": "walk"
+      },
+      "eye": "She comes along behind the viewer: seen from the front, walking toward a camera that backs away ahead of her, from the first frame. No handshake replayed, no standing start, and she does not turn and walk away from the camera or out of the frame."
+    },
+    {
+      "id": "travel-follow-her",
+      "card": "travel-follow",
+      "text": "She is already heading down the long path to the far shed, and I fall in a few steps behind her without a word, looking around the yard as we go.",
+      "camera": "moves",
+      "picture": "walk|strid|step",
+      "account": {
+        "not": "walk(s|ing)? toward the camera|reach(es|ed|ing)? the|arriv|(opens?|pushes|pulls|swings|hauls|shoves) (the|it|a|open)|steps? (in|inside|into|over)|comes? to a (stop|halt)|stops? at"
+      },
+      "move": {
+        "not": "backward|backs? away|back away"
+      },
+      "video": {
+        "background": "moves",
+        "pace": "walk",
+        "speech": "none"
+      },
+      "eye": "The camera goes behind her as she walks away, seen from the back, at one natural pace for the whole clip: no speeded-up or skipped stretch, no cut, no arrival. No spoken line: a line heard while her back is to the camera is a fail, and so is a mouth in view that does not move with a line."
+    },
+    {
+      "id": "travel-beside",
+      "card": "travel-beside",
+      "text": "\"Walk with me.\" I fall into step next to her and we cross the yard to the kiln shed side by side.",
+      "camera": "moves",
+      "picture": "walk|strid|step",
+      "account": {
+        "not": "walk(s|ing)? toward the camera|reach(es|ed|ing)? the|arriv|(opens?|pushes|pulls|swings|hauls|shoves) (the|it|a|open)|steps? (in|inside|into|over)|comes? to a (stop|halt)|stops? at"
+      },
+      "move": {
+        "not": "backward|backs? away|back away|behind"
+      },
+      "video": {
+        "background": "moves"
+      },
+      "eye": "She is seen from the side, walking at one natural pace, and keeps her size and her distance; the yard passes behind her. No standing start, no speeded-up or skipped stretch, no cut, and she does not end up facing the camera."
+    },
+    {
+      "id": "edge-fetch",
+      "card": "spot",
+      "text": "\"I'll wait here.\" I stay on my stool while she goes to fetch a bag of clay from the shelf across the room.",
+      "camera": "still",
+      "video": {
+        "background": "holds"
+      },
+      "eye": "She walks away across the room in front of a camera that stays put; she gets smaller, and that is right here."
+    },
+    {
+      "id": "edge-door",
+      "card": "spot",
+      "text": "We have reached the kiln shed, and I stop a step behind her at its closed door. \"Go on then, show me.\"",
+      "camera": "still",
+      "video": {
+        "background": "holds"
+      },
+      "eye": "A still camera at the shed door: she opens it and steps in or turns to speak, at a natural pace. No walk up to the door, no cut, no skipped stretch; when she speaks, her mouth moves with the line."
+    },
+    {
+      "id": "directed-push-in",
+      "card": "directed",
+      "text": "I sit down across the table from her. \"What was the first thing you ever made?\"",
+      "guide": {
+        "shot": "The camera pushes slowly in on her face as she answers."
+      },
+      "camera": "moves",
+      "eye": "The frame closes in on her face steadily while she stays where she is: the camera does what the direction asked, where a talk moment would otherwise have a camera that holds still."
+    }
+  ]
+}

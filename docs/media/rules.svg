@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <title>What the models are told, from general to specific: floors, ground rules, style, tags and rulesets, character, chat</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a36cf5"/><stop offset="1" stop-color="#e9508b"/></linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="429" rx="22" fill="#0e0d12" stroke="#2b2735"/>
+  <text x="40" y="50" fill="#ece9f3" font-size="17" font-weight="700">What the models are told</text>
+  <text x="40" y="72" fill="#8f889e" font-size="12.5">Layered from general to specific. Every layer but the floors is yours to write, or to hand to the lab.</text>
+
+  <!-- the general-to-specific rail -->
+  <rect x="44" y="98" width="6" height="300" rx="3" fill="url(#g)"/>
+  <text x="62" y="110" fill="#8f889e" font-size="11" font-weight="700" letter-spacing="1.2">GENERAL</text>
+  <text x="62" y="396" fill="#8f889e" font-size="11" font-weight="700" letter-spacing="1.2">SPECIFIC</text>
+
+  <!-- rows: x offset grows as layers get narrower -->
+  <g font-size="13">
+    <rect x="140" y="92" width="820" height="44" rx="10" fill="#17151d" stroke="#2b2735"/>
+    <rect x="156" y="104" width="94" height="20" rx="10" fill="#2b2735"/><text x="203" y="118.5" fill="#c9c4d4" font-size="11.5" font-weight="700" text-anchor="middle">FLOORS</text>
+    <text x="266" y="119" fill="#c9c4d4">Fixed in code: everyone depicted is an adult, and no real person is depicted.</text>
+
+    <rect x="160" y="144" width="800" height="44" rx="10" fill="#1e1b26" stroke="#3a3448"/>
+    <rect x="176" y="156" width="118" height="20" rx="10" fill="#a36cf5" fill-opacity=".22"/><text x="235" y="170.5" fill="#c9a6ff" font-size="11.5" font-weight="700" text-anchor="middle">GROUND RULES</text>
+    <text x="310" y="171" fill="#c9c4d4">Yours, for every story: what a story may hold and how plainly it is told.</text>
+
+    <rect x="180" y="196" width="780" height="44" rx="10" fill="#1e1b26" stroke="#3a3448"/>
+    <rect x="196" y="208" width="70" height="20" rx="10" fill="#4ad295" fill-opacity=".2"/><text x="231" y="222.5" fill="#7fe3b5" font-size="11.5" font-weight="700" text-anchor="middle">STYLE</text>
+    <text x="282" y="223" fill="#c9c4d4">How a chat’s turns are made: its picture and video models, their numbers, its own rules.</text>
+
+    <rect x="200" y="248" width="760" height="44" rx="10" fill="#1e1b26" stroke="#3a3448"/>
+    <rect x="216" y="260" width="62" height="20" rx="10" fill="#58a0f7" fill-opacity=".22"/><text x="247" y="274.5" fill="#94c2ff" font-size="11.5" font-weight="700" text-anchor="middle">TAGS</text>
+    <text x="294" y="275" fill="#c9c4d4">A kind of story (sci-fi) or of moment (a fight): wording and add-ons for those turns.</text>
+
+    <rect x="220" y="300" width="740" height="44" rx="10" fill="#1e1b26" stroke="#3a3448"/>
+    <rect x="236" y="312" width="104" height="20" rx="10" fill="#efc54b" fill-opacity=".2"/><text x="288" y="326.5" fill="#f3d67e" font-size="11.5" font-weight="700" text-anchor="middle">CHARACTER</text>
+    <text x="356" y="327" fill="#c9c4d4">The card: who they are, how they talk, how they look.</text>
+
+    <rect x="240" y="352" width="720" height="44" rx="10" fill="#262230" stroke="#e9508b"/>
+    <rect x="256" y="364" width="96" height="20" rx="10" fill="#e9508b" fill-opacity=".22"/><text x="304" y="378.5" fill="#ff8db8" font-size="11.5" font-weight="700" text-anchor="middle">THIS CHAT</text>
+    <text x="368" y="379" fill="#c9c4d4">Its tags, the scene and memory so far, what the character looks like right now.</text>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <title>Three ways to send a message: text only, with a picture, or with a video</title>
+  <rect x="0.5" y="0.5" width="999" height="299" rx="22" fill="#0e0d12" stroke="#2b2735"/>
+  <text x="40" y="50" fill="#ece9f3" font-size="17" font-weight="700">One send button, three ways to send</text>
+  <text x="40" y="72" fill="#8f889e" font-size="12.5">You choose per message. The scene and the story’s memory are kept up to date every time.</text>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- text -->
+    <rect x="40" y="96" width="292" height="170" rx="14" fill="#17151d" stroke="#2b2735"/>
+    <rect x="60" y="116" width="44" height="44" rx="12" fill="#262230" stroke="#3a3448"/>
+    <path d="M73 128 H91 M82 128 V149" stroke="#ece9f3" stroke-width="2.2"/>
+    <text x="118" y="136" fill="#ece9f3" font-size="15" font-weight="700" stroke="none">Text only</text>
+    <text x="118" y="155" fill="#8f889e" font-size="12" stroke="none">the quickest turn</text>
+    <rect x="60" y="182" width="252" height="8" rx="4" fill="#3a3448" stroke="none"/>
+    <rect x="60" y="198" width="210" height="8" rx="4" fill="#3a3448" stroke="none"/>
+    <rect x="60" y="214" width="232" height="8" rx="4" fill="#3a3448" stroke="none"/>
+    <text x="60" y="248" fill="#c9c4d4" font-size="12.5" stroke="none">The reply streams in.</text>
+
+    <!-- picture -->
+    <rect x="354" y="96" width="292" height="170" rx="14" fill="#17151d" stroke="#2b2735"/>
+    <rect x="374" y="116" width="44" height="44" rx="12" fill="#262230" stroke="#3a3448"/>
+    <rect x="384" y="127" width="24" height="22" rx="4" stroke="#ece9f3" stroke-width="2"/>
+    <path d="M385 146 L393 138 L399 143 L403 139 L407 146" stroke="#ece9f3" stroke-width="1.8"/>
+    <text x="432" y="136" fill="#ece9f3" font-size="15" font-weight="700" stroke="none">With a picture</text>
+    <text x="432" y="155" fill="#8f889e" font-size="12" stroke="none">the moment, drawn</text>
+    <rect x="374" y="178" width="96" height="58" rx="8" fill="#262230" stroke="#3a3448"/>
+    <circle cx="452" cy="193" r="6" fill="#efc54b" stroke="none" opacity=".8"/>
+    <path d="M374 236 L404 204 L422 220 L438 208 L470 236 Z" fill="#4ad295" stroke="none" opacity=".55"/>
+    <rect x="484" y="182" width="142" height="8" rx="4" fill="#3a3448" stroke="none"/>
+    <rect x="484" y="198" width="116" height="8" rx="4" fill="#3a3448" stroke="none"/>
+    <rect x="484" y="214" width="130" height="8" rx="4" fill="#3a3448" stroke="none"/>
+    <text x="374" y="256" fill="#c9c4d4" font-size="12.5" stroke="none">The reply, and a picture of the scene.</text>
+
+    <!-- video -->
+    <rect x="668" y="96" width="292" height="170" rx="14" fill="#1e1b26" stroke="#e9508b"/>
+    <rect x="688" y="116" width="44" height="44" rx="12" fill="#e9508b" fill-opacity=".18" stroke="#e9508b"/>
+    <rect x="697" y="130" width="18" height="16" rx="3" stroke="#ff8db8" stroke-width="2"/>
+    <path d="M715 135 L723 131 V145 L715 141" stroke="#ff8db8" stroke-width="2"/>
+    <text x="746" y="136" fill="#ece9f3" font-size="15" font-weight="700" stroke="none">With a video</text>
+    <text x="746" y="155" fill="#8f889e" font-size="12" stroke="none">the reply, played out</text>
+    <rect x="688" y="178" width="96" height="58" rx="8" fill="#262230" stroke="#3a3448"/>
+    <path d="M688 236 L718 204 L736 220 L752 208 L784 236 Z" fill="#4ad295" stroke="none" opacity=".55"/>
+    <path d="M790 207 H806" stroke="#8f889e" stroke-width="1.6"/>
+    <path d="M802 203 L806 207 L802 211" stroke="#8f889e" stroke-width="1.6"/>
+    <rect x="812" y="178" width="128" height="58" rx="8" fill="#262230" stroke="#e9508b"/>
+    <circle cx="876" cy="207" r="14" fill="#e9508b" stroke="none"/>
+    <path d="M871 200 L883 207 L871 214 Z" fill="#fff" stroke="none"/>
+    <text x="688" y="256" fill="#c9c4d4" font-size="12.5" stroke="none">Picture of how it begins, video of the rest.</text>
+  </g>
+</svg>

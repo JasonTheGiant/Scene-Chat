@@ -1,0 +1,19 @@
+node_modules/
+out/
+dist/
+*.log
+.env*
+*.tmp
+.vscode/
+.lab/
+Thumbs.db
+.DS_Store
+# for a coding assistant, kept on this PC only
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+# the app's data, keys and models, never in the repository
+library/
+tls/
+*.safetensors
+*.gguf
